@@ -1,0 +1,1 @@
+Generative AI, Web 3.0, Metaverse, typescript, Node.js, React Native, Python & Solidity Programming
